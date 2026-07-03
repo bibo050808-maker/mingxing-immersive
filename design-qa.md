@@ -2,6 +2,7 @@
 
 - Source visual truth: `public/assets/visual-reference-mohai-xingmen.png`
 - Implementation URL: `http://127.0.0.1:5173/`
+- Production URL: `https://bibo050808-maker.github.io/mingxing-immersive/`
 - Desktop implementation screenshot: `artifacts/desktop-hero.png`
 - Mobile screenshots: `artifacts/mobile-hero.png`, `artifacts/mobile-question.png`, `artifacts/mobile-result-full.png`
 - Full-view comparison evidence: `artifacts/desktop-hero-comparison.png`
